@@ -1,0 +1,9 @@
+* Make GDelt work
+* Get data about 1 issue (e.g. anti-vaxx), how much work does it take and how good are the results?
+* Setup python env
+* Split the work (data cleaning, viz creation, data exploration)
+* Primary objective is to start small and see how hard it is to get where we want
+
+Ideas:
+* Time histogram
+* Spatial data (with time slider if possible)
