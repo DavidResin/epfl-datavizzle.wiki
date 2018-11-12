@@ -7,3 +7,5 @@
 Ideas:
 * Time histogram
 * Spatial data (with time slider if possible)
+
+All GDelt tables: https://blog.gdeltproject.org/the-datasets-of-gdelt-as-of-february-2016/
