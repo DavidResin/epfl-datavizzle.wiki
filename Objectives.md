@@ -9,4 +9,5 @@ Ideas:
 * Spatial data (with time slider if possible)
 
 All GDelt tables: https://blog.gdeltproject.org/the-datasets-of-gdelt-as-of-february-2016/
+
 GDelt blog with the coolest queries: https://blog.gdeltproject.org/
