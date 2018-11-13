@@ -13,3 +13,5 @@ All GDelt tables: https://blog.gdeltproject.org/the-datasets-of-gdelt-as-of-febr
 GDelt blog with the coolest queries: https://blog.gdeltproject.org/
 
 GDelt Codebook: https://www.gdeltproject.org/data/documentation/CAMEO.Manual.1.1b3.pdf
+
+Txt version: https://www.gdeltproject.org/data/lookups/CAMEO.eventcodes.txt
