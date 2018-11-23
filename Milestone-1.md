@@ -26,7 +26,7 @@ Our initial project was to use the GDelt dataset to explore the evolution and de
 
 The idea that has carried on ever since is to be able to observe the actions of NGOs and IGOs around the world through their coverage both in time and space, using a map along with a histogram. We aim at being able to filter which organizations and covering countries to see or not, with zooming and panning. Joined with the tone scores of articles provided in GDelt, we would be able to visualize how favorable and aware a country's media is towards certain issues, regions or organizations. We thought it would be wise to be able to filter by time-period, with start and end sliders.
 
-The overall feel should be quite organic, making it clear about what click will do what. Buttons to select NGOs/IGOs will be obvious, we will provide a switch between 2 modes : select a country to see all its coverage of events, and select an event to see all its coverage by countries. Any selection of data will be reflected on a time histogram at the bottom.
+The overall feel should be quite organic, making it clear about what click will do what. Buttons to select NGOs/IGOs will be obvious, we will provide a switch between 2 modes : select a country to see all its coverage of events, and select an event to see all its coverage by countries. Any selection of data will be reflected on a time histogram at the bottom. All of this is illustrated in the sketch we provided.
 
 ## Sketches and wireframes
 
